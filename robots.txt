@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://jibran-sahid.github.io/PT-Sahid-Unggul-Mandiri/sitemap.xml
